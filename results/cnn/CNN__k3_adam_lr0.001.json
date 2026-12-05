@@ -1,0 +1,39 @@
+{
+  "model": "CNN",
+  "run": "k3_adam_lr0.001",
+  "params": {
+    "study": "baseline",
+    "kernel_size": 3,
+    "optimizer": "adam",
+    "lr": 0.001,
+    "epochs": 15,
+    "seed": 42,
+    "lr_schedule": "cosine",
+    "img_size": 128,
+    "batch": 64
+  },
+  "n_test": 2394,
+  "accuracy": 0.9591,
+  "precision": 0.9584,
+  "recall": 0.96,
+  "f1": 0.9592,
+  "roc_auc": 0.9909,
+  "confusion_matrix": [
+    [
+      1145,
+      50
+    ],
+    [
+      48,
+      1151
+    ]
+  ],
+  "n_params": 389153,
+  "train_time_s": 139.3,
+  "extra": {
+    "val_accuracy": 0.9686,
+    "best_epoch": 15,
+    "last_val_accuracy": 0.9686
+  },
+  "date": "2026-12-05 11:45"
+}

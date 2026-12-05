@@ -1,0 +1,60 @@
+{
+  "dataset": "MD-SynReal12K",
+  "source": "https://data.mendeley.com/datasets/pjd7shvdgr/1",
+  "images_found": 12000,
+  "images_used": 11957,
+  "removed": {
+    "duplicate": 34,
+    "leak_duplicate_of_test": 9
+  },
+  "near_duplicate_groups_report_only": 11,
+  "per_split": {
+    "train": 8128,
+    "test": 2394,
+    "val": 1435
+  },
+  "per_split_class": {
+    "test/fake": 1199,
+    "test/real": 1195,
+    "train/fake": 4075,
+    "train/real": 4053,
+    "val/fake": 720,
+    "val/real": 715
+  },
+  "original_sizes": {
+    "512x512": 12000
+  },
+  "original_formats": {
+    ".jpg": 12000
+  },
+  "original_median_jpeg_quality": {
+    "fake": 95.0,
+    "real": 86.0
+  },
+  "original_median_KB": {
+    "fake": 97.9,
+    "real": 48.2
+  },
+  "processed": {
+    "size": 224,
+    "format": "JPEG",
+    "quality": 95,
+    "colour": "RGB"
+  },
+  "labels": {
+    "real": 0,
+    "fake": 1
+  },
+  "train_mean_rgb": [
+    0.434,
+    0.4247,
+    0.4028
+  ],
+  "train_std_rgb": [
+    0.2788,
+    0.2708,
+    0.2925
+  ],
+  "val_fraction_of_train": 0.15,
+  "seed": 42
+}

@@ -1,0 +1,8 @@
+split,label_name,Faces,Nature_Animals,Objects,All
+test,fake,400,400,399,1199
+test,real,399,400,396,1195
+train,fake,1360,1359,1356,4075
+train,real,1357,1349,1347,4053
+val,fake,240,240,240,720
+val,real,239,238,238,715
+All,,3995,3986,3976,11957

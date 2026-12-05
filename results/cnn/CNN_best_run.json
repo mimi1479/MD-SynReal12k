@@ -1,0 +1,18 @@
+{
+  "best_run": "k3_adam_lr0.001",
+  "baseline_seed_mean_std": {
+    "val_accuracy": [
+      0.9649,
+      0.0038
+    ],
+    "accuracy": [
+      0.9564,
+      0.0028
+    ],
+    "f1": [
+      0.9568,
+      0.0026
+    ]
+  },
+  "n_seeds": 3
+}
